@@ -1,0 +1,43 @@
+Hola,
+
+He revisado detalladamente los requisitos de su proyecto y ya he desarrollado un prototipo funcional que demuestra todas las características solicitadas.
+
+Demo: https://github.com/sonhuang869-cpu/argol-ai-assistant
+
+Características Implementadas:
+
+- Dashboard con métricas de operaciones, win rate y alertas pendientes
+- Gestión de operaciones con estados (A CERRAR, En Proceso, Concretada)
+- Sistema de Matching & Scoring con campo reasoning y criterios de CUIT
+- Leads proactivos con detección de inactividad (+60 días) y patrones estacionales
+- Gestión de entidades/clientes con cuotas mensuales configurables
+- Chat Text-to-SQL con memoria de sesión y consultas en lenguaje natural
+- Documentación de endpoints API (GET/POST/PATCH)
+- Panel de configuración para IA, base de datos y sistema
+
+Stack Tecnológico del Frontend Demo:
+- Next.js 16 con App Router
+- Tailwind CSS v3.4.4
+- TypeScript
+- Datos mock simulando backend
+
+Stack del Backend (a desarrollar):
+- Python + FastAPI
+- SQLAlchemy (MySQL: argolar_argol)
+- LangChain/SQLDatabaseChain para Text-to-SQL
+- OpenAI/Claude API
+- Sistema de caching con invalidación automática
+
+Endpoints API Documentados:
+- GET /operations/active
+- GET /matching/{id} (con reasoning)
+- GET /ai/proactive-leads
+- POST /entities/{id}/quota
+- POST /ai/query
+- PATCH /operations/{id}/status
+
+Tengo experiencia en desarrollo de middlewares con FastAPI, integración con IA y sistemas de gestión comercial. El código está limpio, documentado y listo para integración con la base de datos MySQL existente.
+
+Disponible para discutir detalles técnicos y el alcance de la Fase 1.
+
+Saludos cordiales,
